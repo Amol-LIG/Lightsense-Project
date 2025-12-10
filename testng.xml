@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/Test Engineer/Downloads/Lightsense">
+        <classes>
+            <class name="org.example.gistest">
+                <methods>
+                    <include name="ClickOnTheDeviceReviewTest"/>
+                    <include name="ComparetheConcentratorDeviceToConcentratorInDeviceModuleTest"/>
+                    <include name="ComparetheLCUDeviceToLCUInDeviceModuleTest"/>
+                    <include name="ComparetheGatewayeviceToGatewayInDeviceModuleTest"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+</suite>
